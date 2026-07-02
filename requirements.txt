@@ -1,0 +1,9 @@
+# Core Requirements
+tkinter>=0.0.0  # Usually included with Python
+
+# Optional (Auto-installed via prompts in GUI)
+pandas>=1.3.0
+openpyxl>=3.6.0
+
+# Python Version
+# Python 3.7+
